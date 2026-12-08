@@ -9,7 +9,14 @@
   
 -🌱 I’m currently a student who wants to become a great developer
 
--📖 Currently learning about: OOP with Javascript, databases with SQL, frontend, backend and AI implementation.
+-📖 Everything I have learned so far:
+
+    💠 Management of relational databases (MySQL)
+    💠 Full-stack web application development
+    💠 JavaScript, HTML5, CSS3, Linux terminal, Git
+    💠 Responsible implementation of AI in specification-driven development (SDD)
+
+-🔧 Currently working on a practical project to implement what I have learned.
 
   </td>
 <td width="50%" align="center">
