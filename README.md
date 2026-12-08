@@ -14,7 +14,8 @@
     💠 Management of relational databases (MySQL)
     💠 Full-stack web application development
     💠 JavaScript, HTML5, CSS3, Linux terminal, Git
-    💠 Responsible implementation of AI in specification-driven development (SDD)
+    💠 Responsible implementation of AI in 
+       specification-driven development (SDD)
 
 -🔧 Currently working on a practical project to implement what I have learned.
 
